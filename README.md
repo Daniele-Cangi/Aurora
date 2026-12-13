@@ -9,6 +9,7 @@
 
 [![Transport CI](https://github.com/Daniele-Cangi/Aurora/actions/workflows/ci.yml/badge.svg)](https://github.com/Daniele-Cangi/Aurora/actions/workflows/ci.yml)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+[![Listed in Awesome Networking](https://img.shields.io/badge/Awesome_Networking-Listed-2f855a?logo=github&logoColor=white)](https://github.com/nyquist/awesome-networking#network-simulators-and-traffic-generators)
 [![Open Source Helpers](https://www.codetriage.com/daniele-cangi/aurora/badges/users.svg)](https://www.codetriage.com/daniele-cangi/aurora)
 
 Aurora is a C++20 systems-research project asking a focused question:
@@ -228,6 +229,10 @@ The full file-by-file guide and all advanced commands remain in
 - The internal LT-like codec is experimental; optional external FEC integrations have separate profiles.
 
 These limitations are part of the evidence contract, not footnotes.
+
+## External listings
+
+- [Awesome Networking: Network Simulators and Traffic Generators](https://github.com/nyquist/awesome-networking#network-simulators-and-traffic-generators) listed Aurora on [29 November 2026](https://github.com/nyquist/awesome-networking/pull/37) as a network research testbed.
 
 ## Contributing and license
 
